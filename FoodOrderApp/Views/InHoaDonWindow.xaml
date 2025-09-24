@@ -1,0 +1,94 @@
+<Window x:Class="FoodOrderApp.Views.InHoaDonWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="In hóa đơn" Height="600" Width="400"
+        WindowStartupLocation="CenterScreen">
+    <Grid x:Name="MainGrid" Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="ZeBo Maganer" FontSize="18" FontWeight="Bold" HorizontalAlignment="Center"/>
+            <TextBlock Text="16B/16 Khu phố bình thuận 2, Thuận Giao, Thuận An, Bình Dương" HorizontalAlignment="Center" Margin="0,5,0,0"/>
+            <TextBlock Text="Điện thoại: 0397722867" HorizontalAlignment="Center" Margin="0,5,0,0"/>
+            <Separator Margin="0,10"/>
+            <TextBlock Text="HÓA ĐƠN" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center"/>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,5,0,0">
+                <TextBlock Text="Số HĐ: " FontWeight="Bold"/>
+                <TextBlock Text="{Binding CurrentOrder.MaHD}"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,5,0,0">
+                <TextBlock Text="Ngày: " FontWeight="Bold"/>
+                <TextBlock Text="{Binding CurrentOrder.NgayLap, StringFormat={}{0:dd/MM/yyyy HH:mm}}"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,5,0,0">
+                <TextBlock Text="Bàn: " FontWeight="Bold"/>
+                <TextBlock Text="{Binding CurrentTable.TenBan}"/>
+            </StackPanel>
+            <Separator Margin="0,10"/>
+        </StackPanel>
+
+        <Grid Grid.Row="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Grid Grid.Row="0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Column="0" Text="Tên món" FontWeight="Bold"/>
+                <TextBlock Grid.Column="1" Text="SL" FontWeight="Bold" Margin="10,0"/>
+                <TextBlock Grid.Column="2" Text="Thành tiền" FontWeight="Bold"/>
+            </Grid>
+
+            <ItemsControl Grid.Row="1" ItemsSource="{Binding CurrentOrder.ChiTietHoaDons}" Margin="0,10">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Margin="0,5">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+
+                            <TextBlock Grid.Column="0" Text="{Binding MonAn.TenMon}"/>
+                            <TextBlock Grid.Column="1" Text="{Binding SoLuong}" Margin="10,0" HorizontalAlignment="Center" Width="30"/>
+                            <TextBlock Grid.Column="2" Text="{Binding ThanhTien, StringFormat={}{0:N0}}" HorizontalAlignment="Right"/>
+                        </Grid>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+            <Grid Grid.Row="2" Margin="0,10">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Row="0" Grid.Column="0" Text="Tổng cộng:" FontWeight="Bold"/>
+                <TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding CurrentOrder.TongTien, StringFormat={}{0:N0} VNĐ}" FontWeight="Bold"/>
+                <TextBlock Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" 
+                           Text="(Đã bao gồm thuế VAT)" FontStyle="Italic" FontSize="11" HorizontalAlignment="Right"/>
+            </Grid>
+        </Grid>
+
+        <StackPanel Grid.Row="2" Margin="0,20,0,0">
+            <TextBlock Text="Cảm ơn quý khách và hẹn gặp lại!" HorizontalAlignment="Center"/>
+            <Button x:Name="PrintButton" Content="In" Width="100" Height="35" Margin="0,20,0,0" HorizontalAlignment="Center" Click="PrintButton_Click"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

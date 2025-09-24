@@ -1,0 +1,24 @@
+﻿<Page x:Class="FoodOrderApp.Views.DanhSachKhuyenMaiPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Quản lý Khuyến mãi">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Khuyến mãi" FontSize="24" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <ListView Grid.Row="1" ItemsSource="{Binding DanhSachKhuyenMai}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Tên khuyến mãi" DisplayMemberBinding="{Binding TenKM}" Width="200"/>
+                    <GridViewColumn Header="Giảm giá" DisplayMemberBinding="{Binding GiaTriGiam, StringFormat={}{0:N0} VNĐ}" Width="120"/>
+                    <GridViewColumn Header="Từ ngày" DisplayMemberBinding="{Binding NgayBatDau, StringFormat={}{0:dd/MM/yyyy}}" Width="120"/>
+                    <GridViewColumn Header="Đến ngày" DisplayMemberBinding="{Binding NgayKetThuc, StringFormat={}{0:dd/MM/yyyy}}" Width="120"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+</Page>

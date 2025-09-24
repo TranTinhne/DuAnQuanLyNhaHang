@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>FoodOrderApp</RootNamespace>
+    <AssemblyName>FoodOrderApp</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WarningLevel>4</WarningLevel>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BCrypt.Net-Next, Version=4.0.3.0, Culture=neutral, PublicKeyToken=1e11be04b6288443, processorArchitecture=MSIL">
+      <HintPath>..\packages\BCrypt.Net-Next.4.0.3\lib\net48\BCrypt.Net-Next.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Gma.QrCodeNet.Encoding, Version=0.4.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\QrCode.Net.0.4.0.0\lib\net45\Gma.QrCodeNet.Encoding.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Xaml.Behaviors, Version=1.1.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Xaml.Behaviors.Wpf.1.1.135\lib\net462\Microsoft.Xaml.Behaviors.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationFramework, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\PresentationFramework.4.6.0\lib\PresentationFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="QRCoder, Version=1.6.0.0, Culture=neutral, PublicKeyToken=c4ed5b9ae8358a28, processorArchitecture=MSIL">
+      <HintPath>..\packages\QRCoder.1.6.0\lib\net40\QRCoder.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.4\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xaml">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Compile Include="Admin\MonAnFormWindow.xaml.cs">
+      <DependentUpon>MonAnFormWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\NhanVienForm.xaml.cs">
+      <DependentUpon>NhanVienForm.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Converters\BoolToBrushConverter.cs" />
+    <Compile Include="Converters\BoolToColorConverter.cs" />
+    <Compile Include="Converters\BoolToStatusConverter.cs" />
+    <Compile Include="Converters\Converters.cs" />
+    <Compile Include="Converters\StringToVisibilityConverter.cs" />
+    <Compile Include="Models\BanAn.cs" />
+    <Compile Include="Models\CaLamViec.cs" />
+    <Compile Include="Models\ChiTietHoaDon.cs" />
+    <Compile Include="Models\HinhThucThanhToan.cs" />
+    <Compile Include="Models\HoaDon.cs" />
+    <Compile Include="Models\KhuyenMai.cs" />
+    <Compile Include="Models\LoaiMon.cs" />
+    <Compile Include="Models\MonAn.cs" />
+    <Compile Include="Models\NhanVien.cs" />
+    <Compile Include="Models\NhatKyHoatDong.cs" />
+    <Compile Include="RelayCommand.cs" />
+    <Compile Include="Repositories\BanAnRepository.cs" />
+    <Compile Include="Repositories\CaLamViecRepository.cs" />
+    <Compile Include="Repositories\HinhThucThanhToanRepository.cs" />
+    <Compile Include="Repositories\HoaDonRepository.cs" />
+    <Compile Include="Repositories\KhuyenMaiRepository.cs" />
+    <Compile Include="Repositories\MonAnRepository.cs" />
+    <Compile Include="Repositories\NhanVienRepository.cs" />
+    <Compile Include="ViewModels\BanAnViewModel.cs" />
+    <Compile Include="ViewModels\CaLamViewModel.cs" />
+    <Compile Include="ViewModels\HoaDonViewModel.cs" />
+    <Compile Include="ViewModels\KhuyenMaiViewModel.cs" />
+    <Compile Include="ViewModels\LoginViewModel.cs" />
+    <Compile Include="ViewModels\MenuMonAnViewModel.cs" />
+    <Compile Include="ViewModels\DatMonAnViewModel.cs" />
+    <Compile Include="ViewModels\NhanVienViewModel.cs" />
+    <Compile Include="ViewModels\PaymentViewModel.cs" />
+    <Compile Include="ViewModels\ReportViewModel.cs" />
+    <Compile Include="ViewModels\BangChonBanViewModel.cs" />
+    <Compile Include="ViewModels\ViewModelBase.cs" />
+    <Compile Include="Admin\AdminDashboardWindow.xaml.cs">
+      <DependentUpon>AdminDashboardWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\DanhSachBanAnPage.xaml.cs">
+      <DependentUpon>DanhSachBanAnPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\DanhSachCaLamPage.xaml.cs">
+      <DependentUpon>DanhSachCaLamPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\DanhSachHoaDonPage.xaml.cs">
+      <DependentUpon>DanhSachHoaDonPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\DanhSachHTTTPage.xaml.cs">
+      <DependentUpon>DanhSachHTTTPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\DanhSachKhuyenMaiPage.xaml.cs">
+      <DependentUpon>DanhSachKhuyenMaiPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\DanhSachMonPage.xaml.cs">
+      <DependentUpon>DanhSachMonPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\DanhSachNhanVienPage.xaml.cs">
+      <DependentUpon>DanhSachNhanVienPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\MessageBoxWindow.xaml.cs">
+      <DependentUpon>MessageBoxWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\DatMonAnPage.xaml.cs">
+      <DependentUpon>DatMonAnPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\DangNhapWindow.xaml.cs">
+      <DependentUpon>DangNhapWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ThanhToanPage.xaml.cs">
+      <DependentUpon>ThanhToanPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\InHoaDonWindow.xaml.cs">
+      <DependentUpon>InHoaDonWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\HoaDonPage.xaml.cs">
+      <DependentUpon>HoaDonPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\BangChonBanPage.xaml.cs">
+      <DependentUpon>BangChonBanPage.xaml</DependentUpon>
+    </Compile>
+    <Page Include="Admin\MonAnFormWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Admin\NhanVienForm.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="MainWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="MainWindow.xaml.cs">
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Page Include="Admin\AdminDashboardWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Admin\DanhSachBanAnPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Admin\DanhSachCaLamPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Admin\DanhSachHoaDonPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Admin\DanhSachHTTTPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Admin\DanhSachKhuyenMaiPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Admin\DanhSachMonPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Admin\DanhSachNhanVienPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\MessageBoxWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\DatMonAnPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\DangNhapWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\ThanhToanPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\InHoaDonWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\HoaDonPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\BangChonBanPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\flan.jpg" />
+    <Resource Include="Images\nuocchanh.jpg" />
+    <Resource Include="Images\tralipton.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\trada.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\garan.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\logo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\khoaitaychien.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\Hamburger.jpg" />
+    <Resource Include="Images\Pizza.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\7up.jpg" />
+    <Resource Include="Images\banhmichao.jpg" />
+    <Resource Include="Images\banhmithonhiky.jpg" />
+    <Resource Include="Images\Coca-Cola.jpg" />
+    <Resource Include="Images\Comteriyaki.jpg" />
+    <Resource Include="Images\gachienphomai.jpg" />
+    <Resource Include="Images\Hotdog.jpg" />
+    <Resource Include="Images\Mispaghetti.jpg" />
+    <Resource Include="Images\pepsi.jpg" />
+    <Resource Include="Images\takoyaki.jpg" />
+    <Resource Include="Images\tradaocamsa.jpg" />
+    <Resource Include="Images\trasuatranchau.jpg" />
+    <Resource Include="Images\unnamed.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\garan-cay.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\banh-mi-ga.jpg" />
+    <Resource Include="Images\Banh-mousse-socola.jpg" />
+    <Resource Include="Images\Banh-quy-bo.jpg" />
+    <Resource Include="Images\Banh-trung.jpg" />
+    <Resource Include="Images\Bap-cai-tron.jpg" />
+    <Resource Include="Images\comga-quay.jpg" />
+    <Resource Include="Images\comga-xoimoi.jpg" />
+    <Resource Include="Images\gaquay-Flava-Crava.jpg" />
+    <Resource Include="Images\Hamburger-Bo-phomai.jpg" />
+    <Resource Include="Images\Hamburger-chay-dau-hu.jpg" />
+    <Resource Include="Images\Hamburger-Ga-Zinger.jpg" />
+    <Resource Include="Images\kem-socola.jpg" />
+    <Resource Include="Images\Kem-vani.jpg" />
+    <Resource Include="Images\MiY-Gavien.jpg" />
+    <Resource Include="Images\MiY-sotbo.jpg" />
+    <Resource Include="Images\Pasta-hai-san.jpg" />
+    <Resource Include="Images\Pizza-haisan.jpg" />
+    <Resource Include="Images\rau-tron-dau-giam.jpg" />
+    <Resource Include="Images\salag-ga.jpg" />
+    <Resource Include="Images\Snackrong.jpg" />
+    <Resource Include="Images\sup-ga-nam.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\MachuyenKhoan.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\error.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\info.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\warning.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\success.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+</Project>

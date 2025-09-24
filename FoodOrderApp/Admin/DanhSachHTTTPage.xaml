@@ -1,0 +1,22 @@
+﻿<Page x:Class="FoodOrderApp.Views.DanhSachHTTTPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Hình thức thanh toán">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Hình thức thanh toán" FontSize="24" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <ListView Grid.Row="1" ItemsSource="{Binding}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Mã" DisplayMemberBinding="{Binding MaHTTT}" Width="80"/>
+                    <GridViewColumn Header="Tên hình thức" DisplayMemberBinding="{Binding TenHTTT}" Width="200"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+</Page>

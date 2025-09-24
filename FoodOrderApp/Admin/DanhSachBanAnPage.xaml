@@ -1,0 +1,22 @@
+﻿<Page x:Class="FoodOrderApp.Views.DanhSachBanAnPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Quản lý Bàn ăn">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Quản lý Bàn ăn" FontSize="24" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <ListView Grid.Row="1" ItemsSource="{Binding DanhSachBanAn}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Tên bàn" DisplayMemberBinding="{Binding TenBan}" Width="150"/>
+                    <GridViewColumn Header="Trạng thái" DisplayMemberBinding="{Binding TrangThai}" Width="150"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+</Page>

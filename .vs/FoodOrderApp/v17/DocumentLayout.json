@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|D:\\Windows n\u00E2ng cao\\FoodOrderApp\\foodorderapp\\admin\\danhsachnhanvienpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|solutionrelative:foodorderapp\\admin\\danhsachnhanvienpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|D:\\Windows n\u00E2ng cao\\FoodOrderApp\\foodorderapp\\admin\\nhanvienform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|solutionrelative:foodorderapp\\admin\\nhanvienform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|D:\\Windows n\u00E2ng cao\\FoodOrderApp\\foodorderapp\\viewmodels\\nhanvienviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|solutionrelative:foodorderapp\\viewmodels\\nhanvienviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|D:\\Windows n\u00E2ng cao\\FoodOrderApp\\foodorderapp\\admin\\nhanvienform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|solutionrelative:foodorderapp\\admin\\nhanvienform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|d:\\windows n\u00E2ng cao\\foodorderapp\\foodorderapp\\views\\dangnhapwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|solutionrelative:foodorderapp\\views\\dangnhapwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|D:\\Windows n\u00E2ng cao\\FoodOrderApp\\foodorderapp\\views\\dangnhapwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|solutionrelative:foodorderapp\\views\\dangnhapwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|D:\\Windows n\u00E2ng cao\\FoodOrderApp\\foodorderapp\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|solutionrelative:foodorderapp\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|D:\\Windows n\u00E2ng cao\\FoodOrderApp\\foodorderapp\\repositories\\nhanvienrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|solutionrelative:foodorderapp\\repositories\\nhanvienrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|D:\\Windows n\u00E2ng cao\\FoodOrderApp\\foodorderapp\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|solutionrelative:foodorderapp\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|D:\\Windows n\u00E2ng cao\\FoodOrderApp\\foodorderapp\\admin\\danhsachnhanvienpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECAA7DA-C540-4E7F-BFFF-54AE1F9D019A}|FoodOrderApp\\FoodOrderApp.csproj|solutionrelative:foodorderapp\\admin\\danhsachnhanvienpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DangNhapWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Views\\DangNhapWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FoodOrderApp\\Views\\DangNhapWindow.xaml.cs",
+              "ToolTip": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Views\\DangNhapWindow.xaml.cs",
+              "RelativeToolTip": "FoodOrderApp\\Views\\DangNhapWindow.xaml.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAswG4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T11:14:59.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "FoodOrderApp\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "FoodOrderApp\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T11:08:00.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DangNhapWindow.xaml",
+              "DocumentMoniker": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Views\\DangNhapWindow.xaml",
+              "RelativeDocumentMoniker": "FoodOrderApp\\Views\\DangNhapWindow.xaml",
+              "ToolTip": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Views\\DangNhapWindow.xaml",
+              "RelativeToolTip": "FoodOrderApp\\Views\\DangNhapWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-15T11:07:55.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DanhSachNhanVienPage.xaml.cs",
+              "DocumentMoniker": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Admin\\DanhSachNhanVienPage.xaml.cs",
+              "RelativeDocumentMoniker": "FoodOrderApp\\Admin\\DanhSachNhanVienPage.xaml.cs",
+              "ToolTip": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Admin\\DanhSachNhanVienPage.xaml.cs",
+              "RelativeToolTip": "FoodOrderApp\\Admin\\DanhSachNhanVienPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T10:57:45.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Models\\NhanVien.cs",
+              "RelativeDocumentMoniker": "FoodOrderApp\\Models\\NhanVien.cs",
+              "ToolTip": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Models\\NhanVien.cs",
+              "RelativeToolTip": "FoodOrderApp\\Models\\NhanVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T10:45:29.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DanhSachNhanVienPage.xaml",
+              "DocumentMoniker": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Admin\\DanhSachNhanVienPage.xaml",
+              "RelativeDocumentMoniker": "FoodOrderApp\\Admin\\DanhSachNhanVienPage.xaml",
+              "ToolTip": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Admin\\DanhSachNhanVienPage.xaml",
+              "RelativeToolTip": "FoodOrderApp\\Admin\\DanhSachNhanVienPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-15T10:38:56.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NhanVienRepository.cs",
+              "DocumentMoniker": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Repositories\\NhanVienRepository.cs",
+              "RelativeDocumentMoniker": "FoodOrderApp\\Repositories\\NhanVienRepository.cs",
+              "ToolTip": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Repositories\\NhanVienRepository.cs",
+              "RelativeToolTip": "FoodOrderApp\\Repositories\\NhanVienRepository.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAowFsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T10:33:01.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NhanVienForm.xaml.cs",
+              "DocumentMoniker": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Admin\\NhanVienForm.xaml.cs",
+              "RelativeDocumentMoniker": "FoodOrderApp\\Admin\\NhanVienForm.xaml.cs",
+              "ToolTip": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Admin\\NhanVienForm.xaml.cs",
+              "RelativeToolTip": "FoodOrderApp\\Admin\\NhanVienForm.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T10:32:51.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NhanVienForm.xaml",
+              "DocumentMoniker": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Admin\\NhanVienForm.xaml",
+              "RelativeDocumentMoniker": "FoodOrderApp\\Admin\\NhanVienForm.xaml",
+              "ToolTip": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\Admin\\NhanVienForm.xaml",
+              "RelativeToolTip": "FoodOrderApp\\Admin\\NhanVienForm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-15T10:32:43.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NhanVienViewModel.cs",
+              "DocumentMoniker": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\ViewModels\\NhanVienViewModel.cs",
+              "RelativeDocumentMoniker": "FoodOrderApp\\ViewModels\\NhanVienViewModel.cs",
+              "ToolTip": "D:\\Windows n\u00E2ng cao\\FoodOrderApp\\FoodOrderApp\\ViewModels\\NhanVienViewModel.cs",
+              "RelativeToolTip": "FoodOrderApp\\ViewModels\\NhanVienViewModel.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAmwI8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T10:26:48.837Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1243,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

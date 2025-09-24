@@ -1,0 +1,51 @@
+﻿<Page x:Class="FoodOrderApp.Views.DanhSachNhanVienPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Quản lý Nhân viên">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Quản lý Nhân viên" FontSize="24" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="Tìm kiếm:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <TextBox Text="{Binding TuKhoaTimKiem, UpdateSourceTrigger=PropertyChanged}" Width="200" Margin="0,0,10,0"/>
+            <TextBlock Text="Vai trò:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <ComboBox SelectedValue="{Binding VaiTroLoc}" Width="100" Margin="0,0,20,0" 
+                      SelectedValuePath="Content" DisplayMemberPath="Content">
+                <ComboBoxItem Content="Tất cả"/>
+                <ComboBoxItem Content="Quản lý"/>
+                <ComboBoxItem Content="Nhân viên"/>
+            </ComboBox>
+            <Button Content="Tìm kiếm" Command="{Binding TimKiemCommand}" Width="80" Margin="5,0"/>
+            <Button Content="Tải lại" Command="{Binding TaiLaiCommand}" Width="80" Margin="5,0"/>
+            <Button Content="Thêm" Command="{Binding ThemNhanVienCommand}" Width="80" Margin="5,0"/>
+            <Button Content="Sửa" Command="{Binding SuaNhanVienCommand}" Width="80" Margin="5,0"/>
+            <Button Content="Xóa" Command="{Binding XoaNhanVienCommand}" Width="80" Margin="5,0"/>
+            <Button Content="Vô hiệu hóa" Command="{Binding VoHieuHoaCommand}" Width="100" Margin="5,0"/>
+        </StackPanel>
+
+        <ListView Grid.Row="2" x:Name="lvNhanVien" ItemsSource="{Binding DanhSachNhanVienHienThi}" SelectedItem="{Binding NhanVienDuocChon}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Họ tên" DisplayMemberBinding="{Binding HoTen}" Width="200"/>
+                    <GridViewColumn Header="Tên đăng nhập" DisplayMemberBinding="{Binding TenDangNhap}" Width="150"/>
+                    <GridViewColumn Header="Vai trò" DisplayMemberBinding="{Binding VaiTro}" Width="100"/>
+                    <GridViewColumn Header="SĐT" DisplayMemberBinding="{Binding SoDienThoai}" Width="120"/>
+                    <GridViewColumn Header="Trạng thái" Width="100">
+                        <GridViewColumn.CellTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding TrangThai, Converter={StaticResource BoolToStatusConverter}}"
+                                           Foreground="{Binding TrangThai, Converter={StaticResource BoolToColorConverter}}"/>
+                            </DataTemplate>
+                        </GridViewColumn.CellTemplate>
+                    </GridViewColumn>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+</Page>
